@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Accesorios de Dama</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>Accesorios de Dama❤️</h1>
+    <nav>
+      <ul>
+        <li><a href="#collares">Collares</a></li>
+        <li><a href="#pulseras">Pulseras</a></li>
+        <li><a href="#aretes">Aretes</a></li>
+        <li><a href="#carrito">🛒 Carrito</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Elegancia & Estilo</h2>
+      <p>Descubre nuestros accesorios especialmente diseñados para ti.</p>
+    </section>
+
+    <section id="collares" class="productos-section">
+      <h2>Collares</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="collar.jpg" alt="Collar Elegante">
+          <h3>Collar Corazón</h3>
+          <p>$55.900</p>
+          <button onclick="carrito.agregar('Collar Corazón', 55)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+          <img src="collar rosa.webp" alt="Collar Rosa">
+          <h3>Collar Rosa</h3>
+          <p>$69.900</p>
+          <button onclick="carrito.agregar('Collar Rosa', 69)">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="pulseras" class="productos-section">
+      <h2>Pulseras</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="pulseras dorada.webp" alt="Pulsera Dorada">
+          <h3>Pulsera Dorada con Verde</h3>
+          <p>$35.900</p>
+          <button onclick="carrito.agregar('Pulsera Dorada con Verde', 35)">Agregar al carrito</button>
+        </div>
+        <div class="producto">
+          <img src="pulsera plata.jpg" alt="Pulsera Plateada">
+          <h3>Pulsera Plateada</h3>
+          <p>$35.900</p>
+          <button onclick="carrito.agregar('Pulsera Plateada', 35)">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="aretes" class="productos-section">
+      <h2>Aretes</h2>
+      <div class="productos">
+        <div class="producto">
+          <img src="perla.webp" alt="Aretes de Perla">
+          <h3>Aretes de Perla</h3>
+          <p>$22.00</p>
+          <button onclick="carrito.agregar('Aretes de Perla', 22)">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="carrito">
+      <h2>🛍️ Tu Carrito</h2>
+      <ul id="lista-carrito"></ul>
+      <p class="total">Total: $<span id="total">0.00</span></p>
+      <button id="vaciar-carrito">Vaciar Carrito</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Accesorios de Dama — Diseñado con Amor 💕</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
